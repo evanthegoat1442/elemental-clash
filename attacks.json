@@ -1,0 +1,165 @@
+
+{
+  "attacks": [
+    {
+      "id": "A0001",
+      "name": "Flame Burst",
+      "element": "Fire",
+      "damage": 25,
+      "type": "Ranged",
+      "rarity": "Common"
+    },
+    {
+      "id": "A0002",
+      "name": "Inferno Wave",
+      "element": "Fire",
+      "damage": 45,
+      "type": "Area",
+      "rarity": "Rare"
+    },
+    {
+      "id": "A0003",
+      "name": "Blazing Meteor",
+      "element": "Fire",
+      "damage": 75,
+      "type": "Ultimate",
+      "rarity": "Epic"
+    },
+    {
+      "id": "A0004",
+      "name": "Frost Spike",
+      "element": "Ice",
+      "damage": 25,
+      "type": "Ranged",
+      "rarity": "Common"
+    },
+    {
+      "id": "A0005",
+      "name": "Glacial Prison",
+      "element": "Ice",
+      "damage": 40,
+      "type": "Control",
+      "rarity": "Rare"
+    },
+    {
+      "id": "A0006",
+      "name": "Absolute Zero",
+      "element": "Ice",
+      "damage": 80,
+      "type": "Ultimate",
+      "rarity": "Epic"
+    },
+    {
+      "id": "A0007",
+      "name": "Tidal Crash",
+      "element": "Water",
+      "damage": 30,
+      "type": "Ranged",
+      "rarity": "Common"
+    },
+    {
+      "id": "A0008",
+      "name": "Whirlpool",
+      "element": "Water",
+      "damage": 45,
+      "type": "Area",
+      "rarity": "Rare"
+    },
+    {
+      "id": "A0009",
+      "name": "Abyssal Surge",
+      "element": "Water",
+      "damage": 75,
+      "type": "Ultimate",
+      "rarity": "Epic"
+    },
+    {
+      "id": "A0010",
+      "name": "Thunderclap",
+      "element": "Storm",
+      "damage": 30,
+      "type": "Ranged",
+      "rarity": "Common"
+    },
+    {
+      "id": "A0011",
+      "name": "Tempest Strike",
+      "element": "Storm",
+      "damage": 50,
+      "type": "Area",
+      "rarity": "Rare"
+    },
+    {
+      "id": "A0012",
+      "name": "Heaven's Wrath",
+      "element": "Storm",
+      "damage": 85,
+      "type": "Ultimate",
+      "rarity": "Epic"
+    },
+    {
+      "id": "A0013",
+      "name": "Vine Lash",
+      "element": "Plant",
+      "damage": 25,
+      "type": "Ranged",
+      "rarity": "Common"
+    },
+    {
+      "id": "A0014",
+      "name": "Thorn Barrage",
+      "element": "Plant",
+      "damage": 45,
+      "type": "Area",
+      "rarity": "Rare"
+    },
+    {
+      "id": "A0015",
+      "name": "Nature's Wrath",
+      "element": "Plant",
+      "damage": 75,
+      "type": "Ultimate",
+      "rarity": "Epic"
+    },
+    {
+      "id": "A0016",
+      "name": "Wind Cutter",
+      "element": "Wind",
+      "damage": 30,
+      "type": "Ranged",
+      "rarity": "Common"
+    },
+    {
+      "id": "A0017",
+      "name": "Chrono Pulse",
+      "element": "Time",
+      "damage": 40,
+      "type": "Control",
+      "rarity": "Rare"
+    },
+    {
+      "id": "A0018",
+      "name": "Void Collapse",
+      "element": "Space",
+      "damage": 65,
+      "type": "Area",
+      "rarity": "Epic"
+    },
+    {
+      "id": "A0019",
+      "name": "Crystal Lance",
+      "element": "Crystal",
+      "damage": 40,
+      "type": "Ranged",
+      "rarity": "Rare"
+    },
+    {
+      "id": "A0020",
+      "name": "Supersonic Nova",
+      "element": "Supersonic",
+      "damage": 150,
+      "type": "Ultimate",
+      "rarity": "Mythical"
+    }
+  ]
+}
